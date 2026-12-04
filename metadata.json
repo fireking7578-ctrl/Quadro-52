@@ -1,0 +1,6 @@
+{
+  "name": "Quadro 52",
+  "description": "A 2, 3, or 4-player classic 52-card table capture game with Wi-Fi hotspot discovery and long-distance invitation codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
